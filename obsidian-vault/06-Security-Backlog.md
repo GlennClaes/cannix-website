@@ -1,6 +1,6 @@
 # Security Backlog
 
-> Audit ran on 2026-12-03T20:48:06.485Z
+> Audit ran on 2026-12-04T10:29:00.815Z
 
 ### Found Vulnerabilities (13)
 - [ ] Fix vulnerability in `@typescript-eslint/eslint-plugin` (Severity: moderate) #security #priority-high
