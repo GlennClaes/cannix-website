@@ -1,8 +1,8 @@
 # Security Backlog
 
-> Audit ran on 2026-12-15T15:10:51.815Z
+> Audit ran on 2026-12-16T09:23:06.858Z
 
-### Found Vulnerabilities (13)
+### Found Vulnerabilities (14)
 - [ ] Fix vulnerability in `@typescript-eslint/eslint-plugin` (Severity: moderate) #security #priority-high
 - [ ] Fix vulnerability in `@typescript-eslint/parser` (Severity: moderate) #security #priority-high
 - [ ] Fix vulnerability in `@typescript-eslint/type-utils` (Severity: moderate) #security #priority-high
@@ -12,6 +12,7 @@
 - [ ] Fix vulnerability in `cross-spawn` (Severity: critical) #security #priority-high
 - [ ] Fix vulnerability in `minimatch` (Severity: moderate) #security #priority-high
 - [ ] Fix vulnerability in `next` (Severity: critical) #security #priority-high
+- [ ] Fix vulnerability in `semver` (Severity: moderate) #security #priority-high
 - [ ] Fix vulnerability in `sharp` (Severity: high) #security #priority-high
 - [ ] Fix vulnerability in `source-map-js` (Severity: high) #security #priority-high
 - [ ] Fix vulnerability in `typescript-eslint` (Severity: moderate) #security #priority-high
